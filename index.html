@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Duniya - The Best Tech Store</title>
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Tech Duniya 🚀</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#monitors">Monitors</a></li>
+                    <li><a href="#about">Tech Info</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">🛒 (0)</div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="images/epPJnZCgzFxvtSrP2fZsUL.jpg" alt="Monitor Slide">
+                <div class="text">Samsung 4K Monitors - Sale Up to 40%!</div>
+            </div>
+            <div class="mySlides fade">
+                <img src="images/hp-spectre-x360-core-i7-10th-gen-13-uhd-oled-touchscreen-laptop-16gb-1tb-ssd-32-gb-intel-optane-windows-10-pro-ms-office-2019-poseidon-blue-1-27-kg-13-aw0188tu-179318794-7mdd8.avif">
+                <div class="text">HP & Dell Laptops - Power and Performance!</div>
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </section>
+
+    <section id="about" class="tech-info">
+        <div class="container">
+            <h2>💻 Tech Gyan: Choose Your Gear</h2>
+            <p>Choosing the right monitor, PC, or laptop can be tricky. We provide the latest information to help you decide.</p>
+            <div class="info-box">
+                <h3>Monitors: IPS vs VA vs TN</h3>
+                <p><strong>IPS (In-Plane Switching):</strong> Best for color accuracy and viewing angles (great for design).</p>
+                <p><strong>VA (Vertical Alignment):</strong> Best contrast ratio and deep blacks (good for movies/casual gaming).</p>
+                <p><strong>TN (Twisted Nematic):</strong> Fastest response times (best for competitive gaming).</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="product-grid-section">
+        <div class="container">
+            <h2>🔥 Hot Selling Products</h2>
+            
+            <div class="product-grid">
+                <div class="product-card" data-category="monitor">
+                    <img src="images/epPJnZCgzFxvtSrP2fZsUL.jpg" alt="Samsung Monitor">
+                    <h3>Samsung Odyssey G7 (Monitor)</h3>
+                    <p class="price">₹ 45,000</p>
+                    <p class="desc">27" Curved, 1ms, 240Hz Gaming Monitor.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="laptop">
+                    <img src="images/hp-spectre-x360-core-i7-10th-gen-13-uhd-oled-touchscreen-laptop-16gb-1tb-ssd-32-gb-intel-optane-windows-10-pro-ms-office-2019-poseidon-blue-1-27-kg-13-aw0188tu-179318794-7mdd8.avif">
+                    <h3>HP Spectre x360 (Laptop)</h3>
+                    <p class="price">₹ 1,15,000</p>
+                    <p class="desc">13.3" OLED, i7, 16GB RAM, Touchscreen.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="keyboard">
+                    <img src="images/B09PNJ4CXL_4.webp" alt="Keyboard">
+                    <h3>Logitech G Pro (Keyboard)</h3>
+                    <p class="price">₹ 11,500</p>
+                    <p class="desc">Tenkeyless Mechanical Keyboard with GX Blue Switches.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                
+                <div class="product-card" data-category="mouse">
+                    <img src="images/Razer-Viper-V2-Pro-Ergonomic-Wireless-Gaming-Mouse-3-1.webp">
+                    <h3>Razer Viper V2 Pro (Mouse)</h3>
+                    <p class="price">₹ 14,000</p>
+                    <p class="desc">Extremely lightweight, high-precision gaming mouse.</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Tech Duniya. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <style>/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header/Nav */
+header {
+    background-color: #1a2b3c; /* Dark Blue */
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #007bff; /* Blue Highlight */
+    border-radius: 5px;
+}
+
+.cart-icon {
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+/* Hero Section / Slideshow */
+.hero-section {
+    background-color: #fff;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.slideshow-container {
+    max-width: 1200px;
+    position: relative;
+    margin: auto;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.text {
+    color: #f2f2f2;
+    font-size: 1.5em;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Next & previous buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Tech Info Section */
+.tech-info {
+    padding: 40px 0;
+    text-align: center;
+    background-color: #fff;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tech-info h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.info-box {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    text-align: left;
+}
+
+.info-box h3 {
+    color: #1a2b3c;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Product Grid */
+.product-grid-section {
+    padding-bottom: 60px;
+}
+
+.product-grid h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1a2b3c;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+    color: #007bff;
+    font-size: 1.4em;
+}
+
+.product-card .price {
+    font-size: 1.5em;
+    color: #dc3545; /* Red for price */
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.product-card .desc {
+    color: #6c757d;
+    font-size: 0.9em;
+    height: 36px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.add-to-cart {
+    background-color: #28a745; /* Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.add-to-cart:hover {
+    background-color: #1e7e34;
+}
+
+/* Footer */
+footer {
+    background-color: #1a2b3c;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <script>// --- Slideshow Functionality ---
+let slideIndex = 1;
+showSlides(slideIndex);
+
+// Next/previous controls
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  
+  slides[slideIndex-1].style.display = "block";
+}
+
+// Auto advance slides (optional)
+setInterval(() => {
+    plusSlides(1);
+}, 5000); // Change slide every 5 seconds
+
+
+// --- Add to Cart (Frontend Mock) ---
+document.addEventListener('DOMContentLoaded', () => {
+    const cartButton = document.querySelector('.cart-icon');
+    let cartCount = 0;
+
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+        button.addEventListener('click', (event) => {
+            // Get product name for alert
+            const productName = event.target.closest('.product-card').querySelector('h3').textContent;
+            
+            // Update cart count
+            cartCount++;
+            cartButton.textContent = `🛒 (${cartCount})`;
+
+            alert(`${productName} added to cart! (Frontend Simulation)`);
+        });
+    });
+});</script>
+</body>
+
+</html>
